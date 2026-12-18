@@ -1,4 +1,4 @@
-<img src="assets/hero.webp" width="100%" alt="Portrait of Saarthak. Builder, designer, editor. On-device agents and systems. Something from nothing.">
+<img src="assets/hero-portrait.webp" width="100%" alt="Portrait of Saarthak. Builder, designer, editor. On-device agents and systems. Something from nothing.">
 
 <p align="center">
 <a href="https://www.linkedin.com/in/saarthak-singh-5589172b9/"><img src="assets/link-linkedin.webp" height="40" alt="LinkedIn"></a>
