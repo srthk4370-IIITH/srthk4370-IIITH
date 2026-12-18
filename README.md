@@ -1,38 +1,40 @@
-<img src="https://raw.githubusercontent.com/srthk4370-IIITH/srthk4370-IIITH/main/assets/banner.svg" alt="Saarthak Singh. I build tools that run on your own machine." width="100%">
+<img src="assets/hero.webp" width="100%" alt="Saarthak. Builder, designer, editor. On-device agents and systems. Something from nothing.">
 
-<br>
-
-I am a CS undergrad at IIIT Hyderabad. I like software you can hold: things that run on the machine in front of you, answer in your own language, and keep your data where you left it. Most of what is below started because the tool I wanted did not exist.
-
-<img src="https://raw.githubusercontent.com/srthk4370-IIITH/srthk4370-IIITH/main/assets/divider.svg" alt="" width="100%">
-
-### Selected work
+<p align="center">
+<a href="https://www.linkedin.com/in/saarthak-singh-5589172b9/"><img src="assets/link-linkedin.webp" height="40" alt="LinkedIn"></a>
+<a href="https://codeforces.com/profile/srthk4370"><img src="assets/link-codeforces.webp" height="40" alt="Codeforces"></a>
+</p>
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/srthk4370-IIITH/CodeArch"><img src="https://raw.githubusercontent.com/srthk4370-IIITH/srthk4370-IIITH/main/assets/card-codearch.svg" alt="CodeArch: walks you through any codebase" width="100%"></a></td>
-<td width="50%"><a href="https://github.com/srthk4370-IIITH/F1Engineer"><img src="https://raw.githubusercontent.com/srthk4370-IIITH/srthk4370-IIITH/main/assets/card-f1engineer.svg" alt="F1 Engineer: a race engineer on your radio" width="100%"></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/srthk4370-IIITH/Vaani"><img src="https://raw.githubusercontent.com/srthk4370-IIITH/srthk4370-IIITH/main/assets/card-vaani.svg" alt="Vaani: Siri for any laptop, in your language" width="100%"></a></td>
-<td width="50%"><a href="https://github.com/srthk4370-IIITH/FingerCursor"><img src="https://raw.githubusercontent.com/srthk4370-IIITH/srthk4370-IIITH/main/assets/card-fingercursor.svg" alt="FingerCursor: write notes with your bare hand" width="100%"></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/srthk4370-IIITH/megathon-qidk"><img src="https://raw.githubusercontent.com/srthk4370-IIITH/srthk4370-IIITH/main/assets/card-qalam.svg" alt="Qalam: speak an incident, get the report" width="100%"></a></td>
-<td width="50%"><a href="https://github.com/srthk4370-IIITH/EmailAgent"><img src="https://raw.githubusercontent.com/srthk4370-IIITH/srthk4370-IIITH/main/assets/card-emailagent.svg" alt="EmailAgent: triages the inbox, never sends blind" width="100%"></a></td>
+<td width="66%">
+
+### Hey, I'm Saarthak
+
+I study Computer Science at **IIIT Hyderabad**, alongside the Data Science BS at **IIT Madras**.
+
+I build AI agents, full-stack apps and the systems underneath them. Lately that means putting the whole model on the device: [Smart City Edge](https://github.com/srthk4370-IIITH/Smart-City) runs a fine-tuned Llama on a phone-class NPU, with no cloud.
+
+**Python, TypeScript, C, C++, Java, Kotlin**
+
+</td>
+<td align="center"><img src="assets/planet.webp" width="210" alt="A slowly turning red wireframe planet"></td>
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/srthk4370-IIITH/srthk4370-IIITH/main/assets/divider.svg" alt="" width="100%">
+<p align="center">
+<a href="https://github.com/srthk4370-IIITH/CodeArch"><img src="assets/card-codearch.webp" width="49%" alt="CodeArch: understand any codebase"></a>
+<a href="https://github.com/srthk4370-IIITH/F1Engineer"><img src="assets/card-f1engineer.webp" width="49%" alt="F1 Engineer: a race engineer on your radio"></a>
+</p>
 
-### Also on the shelf
+<p align="center">
+<a href="https://github.com/srthk4370-IIITH/Vaani"><img src="assets/card-vaani.webp" width="49%" alt="Vaani: Siri for any laptop, in Hinglish"></a>
+<a href="https://github.com/srthk4370-IIITH/megathon-qidk"><img src="assets/card-qalam.webp" width="49%" alt="Qalam: speak an incident, get a report"></a>
+</p>
 
-[**Smart City Edge**](https://github.com/srthk4370-IIITH/Smart-City) a campus watched by a fine-tuned Llama on a Qualcomm NPU, fully offline &nbsp;·&nbsp; [**Downloads Organizer**](https://github.com/srthk4370-IIITH/FolderOrganizer) dedupes by content hash, files the rest with a PyTorch ensemble &nbsp;·&nbsp; [**c-shell**](https://github.com/srthk4370-IIITH/c-shell) a POSIX shell in C, plus an xv6 kernel comparing three schedulers &nbsp;·&nbsp; [**RegexParser**](https://github.com/srthk4370-IIITH/RegexParser) regex to NFA to DFA, from scratch &nbsp;·&nbsp; [**C-Unplugged**](https://github.com/srthk4370-IIITH/CUnplugged) a terminal music player with a live progress UI &nbsp;·&nbsp; [**Bluff**](https://github.com/srthk4370-IIITH/Bluff) real-time multiplayer card game, written entirely by hand
+<p align="center">
+<a href="https://github.com/srthk4370-IIITH/FingerCursor"><img src="assets/card-fingercursor.webp" width="49%" alt="FingerCursor: handwriting into study notes"></a>
+<a href="https://github.com/srthk4370-IIITH/EmailAgent"><img src="assets/card-emailagent.webp" width="49%" alt="EmailAgent: triages Gmail, drafts your replies"></a>
+</p>
 
-### Tools I reach for
-
-```
-Python · TypeScript · C · C++ · Kotlin · Java
-PyTorch · on-device inference · NPU deployment · computer vision · speech
-Next.js · React · FastAPI · WebSockets · SQLite · Postgres
-```
+<img src="assets/strip.webp" width="100%" alt="">
